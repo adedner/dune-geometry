@@ -22,5 +22,5 @@ if( DUNE_ENABLE_PYTHONMODULE_PRECOMPILE )
 endif()
 
 if(SKBUILD)
-  install(TARGETS _geometry LIBRARY DESTINATION python/dune/geometry)
+  install(TARGETS _geometry LIBRARY DESTINATION dune/geometry)
 endif()
